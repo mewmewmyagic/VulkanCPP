@@ -1,0 +1,8 @@
+[
+{
+  "directory": "D:/Code2/VulkanCPP/build",
+  "command": "C:\\msy64\\ucrt64\\bin\\g++.exe -DGLFW_DLL -DVULKAN_HPP_NO_CONSTRUCTORS -ID:/Code2/VulkanCPP/include -isystem C:/VulkanSDK/1.4.363.1/include -g -std=gnu++20 -o CMakeFiles\\VulkanProject.dir\\src\\main.cpp.obj -c D:\\Code2\\VulkanCPP\\src\\main.cpp",
+  "file": "D:/Code2/VulkanCPP/src/main.cpp",
+  "output": "D:/Code2/VulkanCPP/build/CMakeFiles/VulkanProject.dir/src/main.cpp.obj"
+}
+]

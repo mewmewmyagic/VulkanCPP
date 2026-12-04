@@ -1,0 +1,3 @@
+D:/Code2/VulkanCPP/build/CMakeFiles/VulkanProject.dir
+D:/Code2/VulkanCPP/build/CMakeFiles/edit_cache.dir
+D:/Code2/VulkanCPP/build/CMakeFiles/rebuild_cache.dir

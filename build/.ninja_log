@@ -1,0 +1,5 @@
+# ninja log v7
+6	518	8180789076432508	build.ninja	d1c3befe33059922
+6	518	8180789076315471	D:/Code2/VulkanCPP/build/cmake_install.cmake	d1c3befe33059922
+41	13800	8180780223435556	CMakeFiles/VulkanProject.dir/src/main.cpp.obj	c6adda76652e43a1
+13800	14217	8180780361022721	VulkanProject.exe	478278c6be499c94
